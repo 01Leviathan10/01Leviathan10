@@ -1,0 +1,35 @@
+{
+  "scope": "full",
+  "updated_at": "2026-12-18",
+  "window_label": "2024\u20132026",
+  "all_time_contributions": 251,
+  "rolling_12m_contributions": 59,
+  "total_repos": 62,
+  "active_repos_count": 18,
+  "top_languages": [
+    {
+      "name": "Python",
+      "pct": 55.3
+    },
+    {
+      "name": "TypeScript",
+      "pct": 39.8
+    },
+    {
+      "name": "JavaScript",
+      "pct": 1.8
+    },
+    {
+      "name": "Terraform (HCL)",
+      "pct": 1.3
+    },
+    {
+      "name": "PowerShell",
+      "pct": 1.2
+    },
+    {
+      "name": "SQL / PLpgSQL",
+      "pct": 0.6
+    }
+  ]
+}

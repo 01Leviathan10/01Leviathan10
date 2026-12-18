@@ -1,45 +1,65 @@
-# Hi, I'm Marko Milicevic (@01Leviathan10) 👋
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/marko-milicevic-703162b2)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/01Leviathan10)
-[![Email](https://img.shields.io/badge/Email-marko.milicevic0092%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:marko.milicevic0092@gmail.com)
+# Hi, I'm Marko Milicevic (`@01Leviathan10`) 👋
 
-### 🚀 Systems & APM Observability Engineer | Python & Cloud Automation Specialist
+**Systems & APM Observability Engineer · Python, TypeScript & AI Automation**
 
-I specialize in building and optimizing resilient systems infrastructure, high-throughput API integrations, and end-to-end Application Performance Monitoring (APM) telemetry. My work spans deep telemetry audits, distributed tracing across microservices, Linux systems internals, and automated benchmark evaluation.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marko-milicevic-703162b2)
+[![Email](https://img.shields.io/badge/Email-marko.milicevic0092%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marko.milicevic0092@gmail.com)
+![Location](https://img.shields.io/badge/Belgrade%2C%20Serbia-1b1830?style=for-the-badge&logo=googlemaps&logoColor=a9fef7)
+
+</div>
 
 ---
 
-### 🛠 Core Technical Stack & Languages
+I engineer resilient systems infrastructure, end-to-end **Application Performance Monitoring (APM)** telemetry, and production **Python & TypeScript** automation platforms. My work spans distributed tracing across enterprise microservices, Linux systems profiling, Infrastructure as Code, and containerized AI agent / RAG workflows.
 
-| Domain | Technologies & Frameworks |
+---
+
+### 🛠 Core Engineering Stack
+
+| Domain | Technologies & Tools |
 | :--- | :--- |
-| **Core Languages** | **Python (FastAPI, AsyncIO, PyTest, Boto3)**, **TypeScript / JavaScript (Node.js, Express)**, Go, C/C++ |
-| **Observability & APM** | OpenTelemetry, New Relic (NRQL), Datadog, Prometheus, Grafana, Distributed Tracing, Synthetics |
-| **Infrastructure & Cloud** | Linux Internals (Debian/Ubuntu, kernel profiling, systemd), Docker, Kubernetes, AWS (EC2, EKS), Hetzner |
-| **Integration & Automation** | RESTful APIs, Webhooks, CI/CD (GitHub Actions), Event Pipelines, Linux Shell Scripting |
+| **Languages & Frameworks** | **Python** (`FastAPI`, `AsyncIO`, `PyTest`, `Boto3`), **TypeScript / JavaScript** (`Node.js`, `React`, `Express`), Go, C/C++, **PostgreSQL / PLpgSQL** |
+| **Observability & APM** | OpenTelemetry (`OTLP`), New Relic (`NRQL`), Datadog, Prometheus, Grafana, Distributed Tracing, Synthetics |
+| **AI & Workflow Automation** | LangGraph, MCP (Model Context Protocol), `pgvector` RAG, Human-in-the-Loop (HITL) Pipelines, Webhooks & Event Streams |
+| **Infrastructure & Cloud** | Linux Internals (`Debian/Ubuntu`, kernel profiling, `systemd`), Docker, Kubernetes, **Terraform (`HCL`)**, AWS (`EC2`, `EKS`), Hetzner, GitHub Actions |
 
 ---
 
-### 📊 Featured Focus Areas
+### 🎯 Focus Areas
 
-- 🔍 **APM & Distributed Tracing**: Engineering high-fidelity telemetry pipelines, instrumenting microservices with OpenTelemetry, and eliminating false-positive alert noise across enterprise production estates.
-- ⚙️ **Python Automation & Systems Engineering**: Architecting asynchronous diagnostic tools, system metric collectors, and infrastructure deployment pipelines.
-- 🌐 **Cloud Infrastructure & Microservices**: Designing containerized services, monitoring API latency percentiles (p95/p99), and auditing low-level Linux performance.
+- 🔍 **APM & Distributed Tracing** — Building high-fidelity telemetry pipelines, instrumenting microservices with OpenTelemetry, calibrating SLO/error budgets, and eliminating false-positive alert noise across enterprise estates.
+- ⚙️ **Python & TypeScript Systems Engineering** — Architecting asynchronous diagnostic tools, high-throughput API integrations, and local-first operational automation suites.
+- 🤖 **Agentic AI & Retrieval Pipelines** — Designing containerized multi-agent workflows (`LangGraph`, `MCP`), `pgvector` semantic retrieval systems, and deterministic human-in-the-loop review gates.
+- 🌐 **Cloud Infrastructure & Linux Internals** — Provisioning reproducible infrastructure with Terraform and Docker, auditing API latency percentiles (`p95`/`p99`), and profiling low-level Linux performance.
 
 ---
 
-### 📌 Pinned Highlights
+### 📌 Featured Work
 
-- **[cilidius_cloud](https://github.com/01Leviathan10/cilidius_cloud)**: Cloud infrastructure provisioning, containerized deployment pipelines, and observability scaffolding.
-- **[apm-telemetry-toolkit](https://github.com/01Leviathan10/apm-telemetry-toolkit)**: Python & TypeScript instrumentation framework for distributed tracing, OpenTelemetry collectors, and error budget analytics.
-- **[linux-sys-bench](https://github.com/01Leviathan10/linux-sys-bench)**: Linux kernel telemetry collector, API diagnostic scripts, and automated microservices benchmarking.
+#### Public Repositories
+| Repository | Focus |
+| :--- | :--- |
+| **[`apm-telemetry-toolkit`](https://github.com/01Leviathan10/apm-telemetry-toolkit)** | Python & TypeScript instrumentation architecture for OpenTelemetry distributed tracing, HTTP error classification, and SLO analytics. |
+| **[`linux-sys-bench`](https://github.com/01Leviathan10/linux-sys-bench)** | Linux kernel resource profiling, `/proc` & `sysfs` diagnostics, and asynchronous Python API benchmarking engine. |
+| **[`cilidius_cloud`](https://github.com/01Leviathan10/cilidius_cloud)** | Cloud infrastructure provisioning, containerized deployment pipelines, and observability scaffolding. |
+| **[`terraform-devops-challenge`](https://github.com/01Leviathan10/terraform-devops-challenge)** | Terraform (`HCL`) & containerized DevOps infrastructure-as-code workflows. |
+
+#### Selected Private & Production Systems
+- **Digital Agent Factory** *(`Python` · `LangGraph` · `MCP` · `PostgreSQL` · `React`)* — Containerized multi-agent orchestration system with PostgreSQL human-in-the-loop workflows and live operational dashboard.
+- **Career Radar AI** *(`Python` · `FastAPI` · `pgvector`)* — Production AI job-intelligence platform with semantic vector matching and grounded document tailoring.
+- **Paušal Pilot & Business Command Center** *(`Python` · `TypeScript`)* — Local-first accounting automation suite with SEPA PDF parsing, central-bank FX conversion, tax-cap tracking, and financial analytics.
 
 ---
 
 ### 📈 GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=01Leviathan10&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Marko's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=01Leviathan10&layout=compact&theme=radical&langs_count=6" alt="Top Languages" />
+  <img src="./assets/github-stats.svg" alt="Marko's GitHub Telemetry" width="48.5%" />
+  <img src="./assets/top-languages.svg" alt="Marko's Active Language Stack" width="48.5%" />
+</p>
+
+<p align="center">
+  <sub>Native self-hosted SVG telemetry cards — automatically generated via <a href="./.github/workflows/update-telemetry.yml">GitHub Actions</a> with zero external API rate limits.</sub>
 </p>
